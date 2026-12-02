@@ -1,4 +1,4 @@
-Click [here](https://vaa31199.github.io/code-review) to watch the Code Review, where I outline the plan for all enhancements present in this ePortfolio.
+Click [here](https://vaa31199.github.io/CODE-REVIEW) to watch the Code Review, where I outline the plan for all enhancements present in this ePortfolio.
 
 ## Delete this part when the self-reflection is written.
 Just so I can say I did something, [here's the link to the test page I created.](https://vaa31199.github.io/TEST-PAGE)
