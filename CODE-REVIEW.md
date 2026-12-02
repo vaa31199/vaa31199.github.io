@@ -1,6 +1,6 @@
 layout: page
-title: "Code Review"
-permalink: /code-review
+title: "CODE-REVIEW"
+permalink: /CODE-REVIEW
 
 [<-- Return to previous page](https://vaa31199.github.io)
 
