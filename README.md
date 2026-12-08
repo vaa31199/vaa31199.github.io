@@ -1,4 +1,5 @@
 Click [here](https://vaa31199.github.io/CODE-REVIEW) to watch the Code Review, where I outline the plan for all enhancements present in this ePortfolio.
+Click [here](https://vaa31199.github.io/CATEGORY-ONE) to review the enhancements I made under Category One: Software Engineering and Design.
 
 ## Delete this part when the self-reflection is written.
 Just so I can say I did something, [here's the link to the test page I created.](https://vaa31199.github.io/TEST-PAGE)
@@ -7,7 +8,7 @@ I will likely be creating different pages for each of my enhancements, with the 
 # To-Do
 - [x] Test creating separate pages and get a feel for how it works.
 - [x] Create a page for the Code Review.
-- [ ] Create a page explaining Enhancements under Category One: Software Design and Engineering.
+- [x] Create a page explaining Enhancements under Category One: Software Design and Engineering.
 - [ ] Create a page explaining Enhancements under Category Two: Data Structures and Algorithms.
 - [ ] Create a page explaining Enhancements under Category Three: Databases.
 - [ ] Write the self-reflection and replace the current contents of README.md.
