@@ -1,4 +1,5 @@
 Click [here](https://vaa31199.github.io/CODE-REVIEW) to watch the Code Review, where I outline the plan for all enhancements present in this ePortfolio.
+
 Click [here](https://vaa31199.github.io/CATEGORY-ONE) to review the enhancements I made under Category One: Software Engineering and Design.
 
 ## Delete this part when the self-reflection is written.
