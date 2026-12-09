@@ -1,0 +1,18 @@
+layout: page
+title: "CATEGORY-TWO"
+permalink: /CATEGORY-TWO
+
+[<-- Return to the previous page](https://vaa31199.github.io)
+
+# Category Two: Data Structures and Algorithms
+
+## [Source Code](https://github.com/vaa31199/vaa31199.github.io/tree/main/Milestone_4-2_Source_Code)
+
+## Narrative
+The artifact I have chosen to enhance for Category Two: Data Structures and Algorithms is the Name Chooser Bot, which is a personal project I started when I was much earlier into my journey toward becoming a developer; All it does is load in data from a .txt file, randomly chooses up to three random lines, and displays it in a window. The version of the source code I used to start this enhancement was originally developed August 27th, 2023, but the first version of the project was developed on January 19th, 2022.
+
+The main reason I decided to include this in my ePortfolio is largely because of the fact that the bot was an old project. As previously stated, I've come such a long way since I started development that it seemed like a fun way to look back and see how much I've grown as a developer since then. On top of that, I had been wanting to revisit it to see if I would be able to reorganize the code and add some new functionality that I had been planning for quite some time; Now that I've gone through an entire curriculum's worth of content, I can safely say I have the skills and knowledge to do so.
+
+Much like Category One, I didn't have much of a plan for addressing a single specific course outcome with the enhancements made to this iteration of the Name Chooser Bot. The main goal for this round of refinement was to make the code run more efficiently by simplifying the part of the code that handles the name choosing. Looking at the program outcomes and noting the one that seems like it's designed specifically for this category of enhancement, "Design and evaluate computing solutions that solve a given problem using algorithmic principles and computer science practices and standards appropriate to its solution, while managing the trade-offs involved in design choices," I feel like these enhancements do a decent job of accomplishing this. The main enhancement for this iteration of the bot was to employ a new algorithm to speed up the process of selecting the names to output, even if the output time was only marginally faster. Making the process of name selection faster, however, did eliminate the functionality that causes names to be removed from the list after they've been drawn, as well as making the list length check at the end of the program loop unnecessary; Both of these will be fixed with the final polishes.
+
+The process of refining the Name Chooser Bot was significantly easier than I had originally anticipated. I had anticipated struggling with the refinement process because I hadn't done any extensive work with Python in quite a while. Most coursework was done in either Java or C++, which are vastly different to Python, syntax wise; Readjusting was a pain, but it wasn't difficult to do so. I'm not willing to say that any part of this specific enhancement was difficult, because I had a relatively easy time with it. The only part of this enhancement that took longer than a few minutes was the act of reorganizing the code. Instead of attempting to reorganize a copy of the original file, I opted to rewrite the entire file with the same functionality while including more whitespace and necessary comments (while also adding in some more error handling situations).
